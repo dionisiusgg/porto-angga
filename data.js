@@ -23,9 +23,10 @@ const PROYEK = [
 
 // file: path PDF/gambar sertifikat, contoh "assets/sertifikat-1.pdf"
 const SERTIFIKAT = [
-  { judul: "Nama sertifikat", penerbit: "Penerbit", tahun: "Tahun", file: "" },
-  { judul: "Nama sertifikat", penerbit: "Penerbit", tahun: "Tahun", file: "" },
-  { judul: "Nama sertifikat", penerbit: "Penerbit", tahun: "Tahun", file: "" },
+  { judul: "Revolusi Deployment: Bangun Website dengan AI Assist dan Deploy Instan + Secure di EdgeOne", penerbit: "Codepolitan", tahun: "Mar 2026", file: "assets/sertifikat-codepolitan-edgeone.pdf" },
+  { judul: "Pelatihan Generative AI", penerbit: "MyEduSolve", tahun: "Mei 2025", file: "assets/sertifikat-generative-ai.pdf" },
+  { judul: "Webinar: Pengantar AI dan Usecase Sederhana dengan Hackathon", penerbit: "ONE Indonesia", tahun: "Jun 2025", file: "assets/sertifikat-webinar-ai-hackathon.pdf" },
+  { judul: "Incubator Development & Entrepreneurship Advancement Expo 2025", penerbit: "Universitas Tarumanagara", tahun: "Feb 2025", file: "assets/sertifikat-untar-idea-expo.pdf" },
 ];
 
 const TULISAN = [
