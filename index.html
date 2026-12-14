@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dionisius Angga Dwiantoko | UI/UX Designer & Web Developer</title>
+<meta name="description" content="Portofolio Dionisius Angga: UI/UX, web, dan video.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top">Angga</a>
+  <nav>
+    <a href="#proyek">Proyek</a><a href="#sertifikat">Sertifikat</a><a href="#tulisan">Skripsi & Jurnal</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <h1>Dionisius Angga Dwiantoko</h1>
+  <div class="intro">
+    <p>Mahasiswa Sistem Informasi Universitas Tarumanagara. Saya merancang antarmuka, membangun website, dan membuat video.</p>
+    <div class="actions">
+      <a class="btn solid" href="#proyek">Lihat proyek</a>
+      <a class="btn" href="assets/CV-Dionisius-Angga.pdf" download>Unduh CV</a>
+    </div>
+  </div>
+
+  <div class="timeline" role="img" aria-label="Linimasa: magang videografer 2020, konten TikTok 2021–2023, sales 2022, video freelance 2025, magang UI/UX 2026">
+    <div class="ruler"><span></span><div><i>2020</i><i>2021</i><i>2022</i><i>2023</i><i>2024</i><i>2025</i><i>2026</i></div></div>
+    <div class="track"><span>Video</span><div>
+      <b style="--s:0;--w:.25" title="Videografer magang, Indomarco (Jan–Mar 2020)"></b>
+      <b style="--s:5.67;--w:.25" title="Videografer & editor freelance (Sep–Nov 2025)"></b>
+    </div></div>
+    <div class="track"><span>Konten</span><div><b style="--s:1;--w:3">TikTok @Razzanslh</b></div></div>
+    <div class="track"><span>Marketing</span><div><b style="--s:2;--w:1">Sales</b></div></div>
+    <div class="track"><span>UI/UX</span><div><b class="now" style="--s:6;--w:.5" title="UI/UX Designer magang (Jan–Jun 2026)"></b></div></div>
+  </div>
+</section>
+
+<section id="proyek" class="block">
+  <div class="head">
+    <h2>Proyek</h2>
+    <div class="filters">
+      <button data-f="all" aria-pressed="true">Semua</button>
+      <button data-f="uiux" aria-pressed="false">UI/UX</button>
+      <button data-f="web" aria-pressed="false">Web</button>
+      <button data-f="video" aria-pressed="false">Video</button>
+    </div>
+  </div>
+  <div id="grid" class="grid"></div>
+</section>
+
+<section id="sertifikat" class="block tint">
+  <h2>Sertifikat</h2>
+  <ul id="certs" class="certs"></ul>
+</section>
+
+<section id="tulisan" class="block">
+  <h2>Skripsi & Jurnal</h2>
+  <div id="papers"></div>
+</section>
+
+<section id="tentang" class="block tint about">
+  <div>
+    <h2>Tentang</h2>
+    <p>Tertarik pada desain antarmuka dan pengembangan web yang berorientasi pada hasil dan detail. Latar belakang multimedia membuat saya terbiasa memikirkan cerita dan visual sekaligus.</p>
+    <h3>Pendidikan</h3>
+    <p>Universitas Tarumanagara, Sistem Informasi (2023–2027)<br>SMK Global Multimedia Creative School, Multimedia (2018–2021)</p>
+  </div>
+  <dl>
+    <dt>Desain</dt><dd>Figma, Canva, Adobe</dd>
+    <dt>Web</dt><dd>HTML, CSS, Bootstrap, PHP, Python, MySQL</dd>
+    <dt>Video & kantor</dt><dd>CapCut, Microsoft Office</dd>
+    <dt>Bahasa</dt><dd>Indonesia (native), Inggris (dasar)</dd>
+  </dl>
+</section>
+</main>
+
+<footer id="kontak">
+  <h2>Ngobrol, yuk.</h2>
+  <p><a href="mailto:dionanggaa33@gmail.com">dionanggaa33@gmail.com</a></p>
+  <p class="links"><a href="https://www.linkedin.com/in/dionisius-angga-dwiantoko3">LinkedIn</a><a href="https://wa.me/6285176727488">WhatsApp</a></p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
