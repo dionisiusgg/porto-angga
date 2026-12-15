@@ -3,11 +3,11 @@ const link = (url, teks, kosong) => url
   ? `<a class="more" href="${esc(url)}" target="_blank" rel="noopener">${teks}</a>`
   : `<span class="soon">${kosong}</span>`;
 
-const stk = col => `<svg class="stk" viewBox="0 0 100 100" aria-hidden="true"><use href="#fl" width="100" height="100" style="color:${col}"/></svg>`;
+const stk = (id, col, w) => `<svg class="stk" viewBox="0 0 100 100" aria-hidden="true"><use href="#${id}" width="100" height="${w||100}" style="color:${col}"/></svg>`;
 const mock = {
-  uiux: '<div class="phone"><i></i><i></i><i></i></div><div class="phone"><i></i><i></i><i></i></div>' + stk('#ff8fc4'),
-  web: '<div class="browser"><i></i><i></i><i></i><i></i></div>' + stk('#9b6bff'),
-  video: '<div class="player"><i></i></div>' + stk('#fff6df')
+  uiux: '<div class="phone"><i></i><i></i><i></i></div><div class="phone"><i></i><i></i><i></i></div>' + stk('pad','#ff8a1f',70),
+  web: '<div class="browser"><i></i><i></i><i></i><i></i></div>' + stk('note','#8fe3c4'),
+  video: '<div class="player"><i></i></div>' + stk('ball','#fff')
 };
 
 document.getElementById('grid').innerHTML = PROYEK.map(p => `
