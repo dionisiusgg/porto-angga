@@ -23,7 +23,8 @@ nav a:focus-visible{outline-color:var(--blue)}
 .hero{background:var(--blue);color:#fff;padding:56px var(--pad) 64px}
 h1{font-size:clamp(44px,7.2vw,112px);font-weight:800;max-width:11ch;line-height:.95}
 .hero-top{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:32px;margin-bottom:48px}
-.art{width:100%;max-width:600px;justify-self:end}
+.portrait{justify-self:end;width:100%;max-width:420px;rotate:2deg}
+.portrait img{display:block;width:100%;height:auto;border:5px solid var(--ink);border-radius:28px;box-shadow:12px 12px 0 var(--sun);background:#e9e4d8}
 .checker{height:40px;background:repeating-conic-gradient(var(--ink) 0 25%,var(--sun) 0 50%) 0 0/40px 40px}
 .foot{display:grid;grid-template-columns:1fr auto;align-items:center;gap:40px}
 .art2{width:min(340px,38vw)}
@@ -83,7 +84,7 @@ dd{margin-bottom:22px;font-size:20px}
 footer{background:var(--ink);color:#fff;padding:96px var(--pad)}
 footer p{font-size:clamp(18px,3vw,30px);overflow-wrap:anywhere}
 .links{display:flex;gap:24px;margin-top:20px}
-@media(max-width:900px){.hero-top{grid-template-columns:1fr}.art{justify-self:center;max-width:420px}.foot{grid-template-columns:1fr}.art2{width:260px}}
+@media(max-width:900px){.hero-top{grid-template-columns:1fr}.portrait{justify-self:center;max-width:340px;margin-right:12px}.foot{grid-template-columns:1fr}.art2{width:260px}}
 @media(max-width:760px){
   .deco{width:84px;top:20px}
   #tulisan .deco{width:120px;top:20px}
