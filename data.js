@@ -1,4 +1,4 @@
-// EDIT ISI WEB DI SINI. Taruh gambar/PDF di folder assets/, lalu tulis path-nya.
+// EDIT ISI WEB DI SINI. Proyek video: isi yt dengan ID video YouTube (bagian setelah v=) untuk thumbnail HD otomatis. Taruh gambar/PDF di folder assets/, lalu tulis path-nya.
 
 const PROYEK = [
   { judul: "SpinGO Laundry", jenis: "web", label: "Web app laundry, hosting Railway",
@@ -21,7 +21,7 @@ const PROYEK = [
     gambar: "", link: "" },
   { judul: "Video Pembelajaran Pajak", jenis: "video", label: "Videografi & editing",
     isi: "Produksi dan editing video materi pajak internasional untuk dosen, dipublikasikan di kanal YouTube latifah official.",
-    gambar: "assets/video-pajak.jpg", link: "https://www.youtube.com/@latifahofc" },
+    gambar: "assets/video-pajak.jpg", yt: "", link: "https://www.youtube.com/@latifahofc" },
 ];
 
 // file: path PDF/gambar sertifikat, contoh "assets/sertifikat-1.pdf"

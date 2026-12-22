@@ -10,9 +10,10 @@ const mock = {
   video: '<div class="player"><i></i></div>' + stk('ball','#fff')
 };
 
+const ytThumb = p => p.yt ? `https://i.ytimg.com/vi/${p.yt}/maxresdefault.jpg` : p.gambar;
 document.getElementById('grid').innerHTML = PROYEK.map(p => `
   <article data-j="${p.jenis}">
-    <div class="cover ${p.jenis}">${p.gambar ? `<img src="${esc(p.gambar)}" alt="Tampilan ${esc(p.judul)}" loading="lazy">` : mock[p.jenis]}</div>
+    <div class="cover ${p.jenis}">${ytThumb(p) ? `<img src="${esc(ytThumb(p))}" alt="Tampilan ${esc(p.judul)}" loading="lazy" ${p.yt ? `onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${esc(p.yt)}/hqdefault.jpg'"` : ''}>` : mock[p.jenis]}</div>
     <h3>${esc(p.judul)}</h3>
     <p class="label">${esc(p.label)}</p>
     <p>${esc(p.isi)}</p>
