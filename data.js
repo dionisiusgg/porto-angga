@@ -1,6 +1,9 @@
 // EDIT ISI WEB DI SINI. Taruh gambar/PDF di folder assets/, lalu tulis path-nya.
 
 const PROYEK = [
+  { judul: "SpinGO Laundry", jenis: "web", label: "Web app laundry, hosting Railway",
+    isi: "Website layanan laundry antar-jemput: katalog layanan dengan filter, pemesanan online, pelacakan pesanan lewat dashboard, serta tombol WhatsApp dan peta lokasi. Dikerjakan sebagai proyek freelance.",
+    gambar: "https://spingo-app-production.up.railway.app/images/hero.jpg", link: "https://spingo-app-production.up.railway.app/" },
   { judul: "Koperasi We Are UI", jenis: "uiux", label: "UI/UX aplikasi mobile",
     isi: "User flow, desain, prototype di Figma, sampai handoff ke developer. Dikerjakan saat magang 2026.",
     gambar: "", link: "" },
