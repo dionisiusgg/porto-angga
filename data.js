@@ -20,8 +20,8 @@ const PROYEK = [
     isi: "Website dengan halaman informasi, pendaftaran, dan desain responsif di berbagai perangkat.",
     gambar: "", link: "" },
   { judul: "Video Pembelajaran Pajak", jenis: "video", label: "Videografi & editing",
-    isi: "Produksi dan editing video materi pajak untuk dosen, dipublikasikan di YouTube.",
-    gambar: "", link: "" },
+    isi: "Produksi dan editing video materi pajak internasional untuk dosen, dipublikasikan di kanal YouTube latifah official.",
+    gambar: "assets/video-pajak.jpg", link: "https://www.youtube.com/@latifahofc" },
 ];
 
 // file: path PDF/gambar sertifikat, contoh "assets/sertifikat-1.pdf"
