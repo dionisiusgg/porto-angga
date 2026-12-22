@@ -7,6 +7,7 @@ const stk = (id, col, w) => `<svg class="stk" viewBox="0 0 100 100" aria-hidden=
 const mock = {
   uiux: '<div class="phone"><i></i><i></i><i></i></div><div class="phone"><i></i><i></i><i></i></div>' + stk('pad','#ff8a1f',70),
   web: '<div class="browser"><i></i><i></i><i></i><i></i></div>' + stk('note','#8fe3c4'),
+  data: '<div class="browser"><i></i><i></i><i></i><i></i></div>' + stk('sun','#ffc93c'),
   video: '<div class="player"><i></i></div>' + stk('ball','#fff')
 };
 
