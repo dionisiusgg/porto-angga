@@ -42,9 +42,23 @@ const PROYEK = [
 // file: path PDF/gambar sertifikat, contoh "assets/sertifikat-1.pdf"
 const SERTIFIKAT = [
   { judul: "Revolusi Deployment: Bangun Website dengan AI Assist dan Deploy Instan + Secure di EdgeOne", penerbit: "Codepolitan", tahun: "Mar 2026", file: "assets/sertifikat-codepolitan-edgeone.pdf" },
-  { judul: "Generative AI", penerbit: "MyEduSolve", tahun: "Mei 2025", file: "assets/sertifikat-generative-ai.pdf" },
+  { judul: "Mini Tournament 2025", penerbit: "BEM FTI Universitas Tarumanagara", tahun: "Des 2025", file: "assets/sertifikat/mini-tournament-2025.jpg" },
+  { judul: "Supply Chain Youth Network on Campus", penerbit: "ISCEA Indonesia x Universitas Tarumanagara", tahun: "Okt 2025", file: "assets/sertifikat/supply-chain-iscea.pdf" },
+  { judul: "From Zero to Web3 Hero", penerbit: "FTI Universitas Tarumanagara (Campus Takeover)", tahun: "Sep 2025", file: "assets/sertifikat/web3-hero.pdf" },
+  { judul: "FORKAM 2026: Jembatan Aspirasi, Ruang Kolaborasi", penerbit: "DPM FTI Universitas Tarumanagara", tahun: "2026", file: "assets/sertifikat/forkam-2026.pdf" },
+  { judul: "Indonesian Vizz Idol Competition and Hands-on Tableau Fundamentals", penerbit: "Zenith Academy", tahun: "Jun 2025", file: "assets/sertifikat/tableau-workshop.jpg" },
+  { judul: "Kuliah Umum: Biar Gak Asal Tebak Ini Cara Pakai Data Biar Bisnismu Makin Cuan!", penerbit: "FTI Universitas Tarumanagara", tahun: "Jun 2025", file: "assets/sertifikat/kuliah-umum-bisnisgood.pdf" },
   { judul: "Webinar: Pengantar AI dan Usecase Sederhana dengan Hackathon", penerbit: "ONE Indonesia", tahun: "Jun 2025", file: "assets/sertifikat-webinar-ai-hackathon.pdf" },
+  { judul: "Generative AI", penerbit: "MyEduSolve", tahun: "Mei 2025", file: "assets/sertifikat-generative-ai.pdf" },
+  { judul: "Forum Komunikasi & Aspirasi Mahasiswa: Sinergi Aspirasi, Satu Arah Perubahan", penerbit: "DPM FTI Universitas Tarumanagara", tahun: "Mei 2025", file: "assets/sertifikat/forkam-2025-mei.jpg" },
+  { judul: "AMD Classroom (Talkshow)", penerbit: "AMD Indonesia x FTI Universitas Tarumanagara", tahun: "Mar 2025", file: "assets/sertifikat/amd-classroom.pdf" },
+  { judul: "Informatics Exhibition 2025", penerbit: "BEM FTI Universitas Tarumanagara", tahun: "Mar 2025", file: "assets/sertifikat/informatics-exhibition-2025.pdf" },
   { judul: "Incubator Development & Entrepreneurship Advancement Expo 2025", penerbit: "Universitas Tarumanagara", tahun: "Feb 2025", file: "assets/sertifikat-untar-idea-expo.pdf" },
+  { judul: "Forum Komunikasi & Aspirasi Mahasiswa: Bridges Shine Together", penerbit: "DPM FTI Universitas Tarumanagara", tahun: "Nov 2024", file: "assets/sertifikat/forkam-2024-nov.jpg" },
+  { judul: "Understanding the Essence of Machine Learning: Definitions, Intersections, and Applications (Guest Lecture)", penerbit: "FTI Universitas Tarumanagara", tahun: "Agu 2024", file: "assets/sertifikat/kuliah-tamu-machine-learning.pdf" },
+  { judul: "Forum Komunikasi & Aspirasi Mahasiswa: Be the Spark That Ignites Change", penerbit: "DPM FTI Universitas Tarumanagara", tahun: "Jun 2024", file: "assets/sertifikat/forkam-2024-juni.jpg" },
+  { judul: "Seminar FTI UNTAR 2024: Connectopia, Elevating Workspaces in the Smart City Horizon", penerbit: "BEM FTI Universitas Tarumanagara", tahun: "Mei 2024", file: "assets/sertifikat/seminar-connectopia.jpg" },
+  { judul: "Forum Komunikasi & Aspirasi Mahasiswa: Aspiring Together, Voices for a Brighter Future", penerbit: "DPM FTI Universitas Tarumanagara", tahun: "Nov 2023", file: "assets/sertifikat/forkam-2023.jpg" },
 ];
 
 const TULISAN = [
