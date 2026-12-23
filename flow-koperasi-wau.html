@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flow Koperasi We Are UI | Angga</title>
+<style>
+@font-face{font-family:D;src:url(fonts/display.woff2) format("woff2");font-weight:200 800}
+@font-face{font-family:B;src:url(fonts/body.woff2) format("woff2");font-weight:300 800}
+:root{--blue:#2438d8;--ink:#111638;--sun:#ffc93c;--mist:#edf0fc;--coral:#ff7a66;--mint:#8fe3c4}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 B,system-ui,sans-serif;color:var(--ink);background:var(--mist)}
+header{background:var(--sun);border-bottom:4px solid var(--ink);padding:28px 5vw 32px}
+header a.back{display:inline-block;font-weight:700;color:var(--ink);margin-bottom:14px;text-decoration:none;border-bottom:2px solid var(--ink)}
+h1{font:800 clamp(30px,5vw,56px)/1.05 D,sans-serif;margin:0 0 10px;letter-spacing:-.02em}
+header p{max-width:62ch;margin:0}
+main{padding:28px 5vw 60px;max-width:1560px;margin:auto}
+section{margin:0 0 34px;border:4px solid var(--ink);border-radius:20px;background:#fff;box-shadow:8px 8px 0 var(--ink);overflow:hidden}
+section>h2{margin:0;padding:12px 20px;font:800 22px D,sans-serif;border-bottom:4px solid var(--ink)}
+section>h2 span{font:500 15px B,sans-serif;margin-left:10px;opacity:.8}
+.l1>h2{background:var(--sun)}.l2>h2{background:var(--mint)}.l3>h2{background:var(--coral)}
+.row{display:flex;align-items:center;gap:0;padding:22px 20px;overflow-x:auto}
+.s{flex:none;width:136px;text-decoration:none;color:inherit;text-align:center}
+.f{display:block;height:272px;overflow:hidden;border:3px solid var(--ink);border-radius:16px;background:#f4f4f4;position:relative}
+.f img{display:block;width:100%;height:auto}
+.f::after{content:"";position:absolute;inset:auto 0 0 0;height:36px;background:linear-gradient(transparent,rgba(255,255,255,.9))}
+.s b{display:block;font-size:14px;margin-top:8px;line-height:1.25}.s em{display:block;font-size:12px;opacity:.7;font-style:normal;margin-top:2px}
+.s:hover .f{box-shadow:5px 5px 0 var(--blue)}
+.arr{flex:none;position:relative;width:60px;height:3px;background:var(--ink);margin:0 4px;align-self:center;margin-bottom:46px}
+.arr::after{content:"";position:absolute;right:-2px;top:-7px;border:8px solid transparent;border-left:12px solid var(--ink);border-right:0}
+.arr small{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);font:700 11.5px/1.15 B;text-align:center;width:66px;white-space:normal}
+.grp{flex:none;display:flex;gap:14px;border:3px dashed var(--ink);border-radius:18px;padding:34px 16px 14px;position:relative;background:var(--mist)}
+.grp>i{position:absolute;top:8px;left:16px;font:700 12.5px B;font-style:normal}
+.stub{flex:none;width:30px;height:3px;background:var(--ink);align-self:center;margin-bottom:46px}
+.paths{display:flex;flex-direction:column;gap:18px;border-left:3px solid var(--ink);padding-left:0;margin-left:0}
+.path{display:flex;align-items:center;position:relative;padding-left:0}
+.path>i{position:absolute;top:-4px;left:66px;font:700 12.5px B;font-style:normal;background:var(--sun);border:2px solid var(--ink);border-radius:99px;padding:0 10px;z-index:1}
+.note{padding:0 20px 18px;font-size:14px;opacity:.85;max-width:90ch}
+@media(max-width:700px){main{padding-inline:3vw}}
+</style></head><body>
+<header><a class="back" href="index.html#proyek">Kembali ke portofolio</a>
+<h1>Flow Koperasi We Are UI</h1>
+<p>Alur aplikasi mobile koperasi mahasiswa: dari mendaftar jadi anggota, mengajukan pinjaman motor atau kasbon, sampai memantau status pengajuan. Klik layar untuk melihat versi penuh.</p></header>
+<main>
+<section class="l1"><h2>Jadi anggota<span>Status keanggotaan: Nonaktif, lalu Semi Aktif</span></h2>
+<div class="row">
+<a class="s" href="assets/wau/beranda-nonaktif.jpg" target="_blank" rel="noopener"><span class="f"><img src="assets/wau/beranda-nonaktif.jpg" alt="Beranda, status Nonaktif" loading="lazy"></span><b>Beranda, status Nonaktif</b><em>Anggota belum aktif</em></a><span class="arr"><small>Ajukan</small></span>
+<a class="s" href="assets/wau/wajib-kosong.jpg" target="_blank" rel="noopener"><span class="f"><img src="assets/wau/wajib-kosong.jpg" alt="Form Wajib" loading="lazy"></span><b>Form Wajib</b><em>3 bagian belum diisi</em></a><span class="arr"><small>Isi tiap bagian</small></span>
+<div class="grp"><i>Tiga bagian, urutan bebas</i>
+<a class="s" href="assets/wau/form-koperasi.jpg" target="_blank" rel="noopener"><span class="f"><img src="assets/wau/form-koperasi.jpg" alt="Data Koperasi" loading="lazy"></span><b>Data Koperasi</b><em>Upload KTP, biodata</em></a><a class="s" href="assets/wau/modal-jasa.jpg" target="_blank" rel="noopener"><span class="f"><img src="assets/wau/modal-jasa.jpg" alt="Penyedia Jasa" loading="lazy"></span><b>Penyedia Jasa</b><em>Pilih dari daftar</em></a><a class="s" href="assets/wau/form-ortu.jpg" target="_blank" rel="noopener"><span class="f"><img src="assets/wau/form-ortu.jpg" alt="Data Orang Tua" loading="lazy"></span><b>Data Orang Tua</b><em>Nama, hubungan, kontak</em></a></div>
+<span class="arr"><small>Semua selesai</small></span>
+<a class="s" href="assets/wau/wajib-lengkap.jpg" target="_blank" rel="noopener"><span class="f"><img src="assets/wau/wajib-lengkap.jpg" alt="Form Wajib lengkap" loading="lazy"></span><b>Form Wajib lengkap</b><em>Tombol Ajukan aktif</em></a><span class="arr"><small>Ajukan</small></span>
+<a class="s" href="assets/wau/semi-aktif.jpg" target="_blank" rel="noopener"><span class="f"><img src="assets/wau/semi-aktif.jpg" alt="Beranda, Semi Aktif" loading="lazy"></span><b>Beranda, Semi Aktif</b><em>Data diproses tim</em></a>
+</div></section>
+
+<section class="l2"><h2>Ajukan pinjaman<span>Setelah status anggota Aktif</span></h2>
+<div class="row">
+<a class="s" href="assets/wau/aktif.jpg" target="_blank" rel="noopener"><span class="f"><img src="assets/wau/aktif.jpg" alt="Beranda, status Aktif" loading="lazy"></span><b>Beranda, status Aktif</b><em>Pinjaman atau Kasbon</em></a><span class="stub"></span>
+<div class="paths">
+<div class="path"><i>Pinjaman motor</i><span class="arr"></span><a class="s" href="assets/wau/motor-kosong.jpg" target="_blank" rel="noopener"><span class="f"><img src="assets/wau/motor-kosong.jpg" alt="Form Pinjaman Motor" loading="lazy"></span><b>Form Pinjaman Motor</b><em>Data mahasiswa dan orang tua</em></a><span class="arr"><small>Pilih motor</small></span><a class="s" href="assets/wau/motor-pilih.jpg" target="_blank" rel="noopener"><span class="f"><img src="assets/wau/motor-pilih.jpg" alt="Pilih motor" loading="lazy"></span><b>Pilih motor</b><em>Dropdown pilihan</em></a><span class="arr"><small>Isi nominal dan tenor</small></span><a class="s" href="assets/wau/motor-isi.jpg" target="_blank" rel="noopener"><span class="f"><img src="assets/wau/motor-isi.jpg" alt="Form terisi" loading="lazy"></span><b>Form terisi</b><em>Kirim Pengajuan</em></a></div>
+<div class="path"><i>Kasbon</i><span class="arr"></span><a class="s" href="assets/wau/kasbon-kosong.jpg" target="_blank" rel="noopener"><span class="f"><img src="assets/wau/kasbon-kosong.jpg" alt="Form Kasbon" loading="lazy"></span><b>Form Kasbon</b><em>Tujuan, jumlah, tenor</em></a><span class="arr"><small>Isi pencairan dan kontak</small></span><a class="s" href="assets/wau/kasbon-isi.jpg" target="_blank" rel="noopener"><span class="f"><img src="assets/wau/kasbon-isi.jpg" alt="Form terisi" loading="lazy"></span><b>Form terisi</b><em>Submit</em></a></div>
+</div></div></section>
+
+<section class="l3"><h2>Pantau pengajuan<span>Ikon riwayat di beranda</span></h2>
+<div class="row">
+<a class="s" href="assets/wau/his-verif.jpg" target="_blank" rel="noopener"><span class="f"><img src="assets/wau/his-verif.jpg" alt="History Pengajuan" loading="lazy"></span><b>History Pengajuan</b><em>Tab Menunggu Verifikasi</em></a><span class="arr"><small>Diverifikasi</small></span>
+<a class="s" href="assets/wau/his-proses.jpg" target="_blank" rel="noopener"><span class="f"><img src="assets/wau/his-proses.jpg" alt="Tab Proses" loading="lazy"></span><b>Tab Proses</b><em>Info dikirim ke email</em></a><span class="stub"></span>
+<div class="paths">
+<div class="path"><i>Disetujui</i><span class="arr"></span><a class="s" href="assets/wau/his-berhasil.jpg" target="_blank" rel="noopener"><span class="f"><img src="assets/wau/his-berhasil.jpg" alt="Tab Berhasil" loading="lazy"></span><b>Tab Berhasil</b><em>Tombol Lanjutkan</em></a></div>
+<div class="path"><i>Ditolak</i><span class="arr"></span><a class="s" href="assets/wau/his-gagal.jpg" target="_blank" rel="noopener"><span class="f"><img src="assets/wau/his-gagal.jpg" alt="Tab Gagal" loading="lazy"></span><b>Tab Gagal</b><em>Pengajuan ditolak</em></a></div>
+</div></div></section>
+</main></body></html>

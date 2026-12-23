@@ -18,7 +18,7 @@ document.getElementById('grid').innerHTML = PROYEK.map(p => `
     <h3>${esc(p.judul)}</h3>
     <p class="label">${esc(p.label)}</p>
     <p>${esc(p.isi)}</p>
-    ${p.link ? link(p.link, 'Buka proyek', '') : ''}
+    ${p.link ? link(p.link, p.linkTeks || 'Buka proyek', '') : ''}
   </article>`).join('');
 
 document.getElementById('certs').innerHTML = SERTIFIKAT.map(s => `
