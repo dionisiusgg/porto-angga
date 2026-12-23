@@ -100,3 +100,5 @@ footer p{font-size:clamp(18px,3vw,30px);overflow-wrap:anywhere}
   .ruler i{padding-left:2px;font-size:10px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+
+.cover.fit{background:#fff}.cover.fit img{object-fit:contain}
